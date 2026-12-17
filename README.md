@@ -1,6 +1,6 @@
 # Afula Kombat
 
-A local arcade fighting game with nine fighters and seven stages in Afula.
+A local arcade fighting game with nine fighters and eleven stages in Afula.
 
 [Play on Levi69](https://levi69.org/afula-kombat/)
 
@@ -10,7 +10,7 @@ Choose VS CPU or 2 Players, then pick both fighters and a stage.
 | Mode | Move | Jump | Guard | Punch | Kick | Special |
 | --- | --- | --- | --- | --- | --- | --- |
 | Solo | A / D | W | S | J | K | Space |
-| Player 1 | A / D | W | S | F | G | H |
+| Player 1 | A / D | W | S | F | G | Space |
 | Player 2 | ← / → | ↑ | ↓ | J | K | L |
 
 Press Esc to pause and Enter after the round for a rematch.
