@@ -13,6 +13,8 @@ Choose VS CPU or 2 Players, then pick both fighters and a stage.
 | Player 1 | A / D | W | S | F | G | Space |
 | Player 2 | ← / → | ↑ | ↓ | J | K | L |
 
+Hold Guard (Down) on the ground and press Punch or Kick for a low strike. Guard alone blocks both. A low punch saves your pickup for a standing swing.
+
 Press Esc to pause and Enter after the round for a rematch.
 When playing Dekel against Ron, collect three biscuits and use your special to summon the dog.
 
